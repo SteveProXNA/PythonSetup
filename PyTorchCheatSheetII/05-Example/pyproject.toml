@@ -39,7 +39,7 @@ dependencies = [
     "torch-spline-conv==1.2.2+pt22cu121; platform_system != 'Windows'",
     "pyg-lib==0.4.0+pt22cu121; platform_system != 'Windows'",
     "torch-geometric>=2.7.0",
-    "transformers>=4.38,<4.45",
+    "transformers>=4.38,<4.54",
     "websockets",
     "setuptools>=68,<75",
 
