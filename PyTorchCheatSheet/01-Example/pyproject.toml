@@ -20,7 +20,7 @@ dependencies = [
     "torch-cluster==1.6.3+pt22cu121; platform_system != 'Windows'",
     "torch-spline-conv==1.2.2+pt22cu121; platform_system != 'Windows'",
     "pyg-lib==0.4.0+pt22cu121; platform_system != 'Windows'",
-    "transformers>=4.38,<4.45",
+    "transformers>=4.38,<5.1",
     "torch-geometric>=2.7.0",
     "pytorch3d @ git+https://github.com/facebookresearch/pytorch3d.git@v0.7.7",
     "torchsparse @ git+https://github.com/mit-han-lab/torchsparse.git@v2.0.0",
